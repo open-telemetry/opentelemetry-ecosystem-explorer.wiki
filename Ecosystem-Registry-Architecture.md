@@ -54,6 +54,10 @@ When creating a new metadata watcher, the following requirements must be met:
 - The watcher must support backfilling and regenerating registry data for any historical version of the target source (assuming metadata exists).
 - This capability enables full registry rebuilds and simplifies recovery or migration scenarios.
 
+### Registry Output
+
+= Items in the registry must be output in a deterministic ordering to avoid unnecessary updates
+
 ---
 
 ## Watcher Structure and Ownership
